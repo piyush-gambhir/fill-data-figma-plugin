@@ -4,7 +4,7 @@ Populate selected Figma layers with vehicle data from the configured Google Shee
 
 ## Development
 
-Use Node 26.12.1 and pnpm 12.15.0:
+Use Node 26.13.1 and pnpm 12.23.0:
 
 ```sh
 pnpm install --frozen-lockfile
