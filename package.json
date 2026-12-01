@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "Populate selected Figma layers with vehicle data.",
   "main": "code.js",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.25.1",
   "engines": {
-    "node": ">=26.13.1 <27"
+    "node": ">=26.14.0 <27"
   },
   "scripts": {
     "build": "node node_modules/typescript7/bin/tsc -p tsconfig.json",
