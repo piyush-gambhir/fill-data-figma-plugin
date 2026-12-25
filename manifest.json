@@ -10,7 +10,7 @@
   "editorType": ["figma", "figjam", "slides"],
   "networkAccess": {
     "allowedDomains": [
-      "https://media.example.com",
+      "https://example.com",
       "https://docs.google.com",
       "https://api.allorigins.win"
     ]

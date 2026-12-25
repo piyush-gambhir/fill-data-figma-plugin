@@ -1,5 +1,5 @@
 {
-  "name": "Acme-vehicle-info",
+  "name": "fill-vehicle-data",
   "version": "1.0.0",
   "description": "Populate selected Figma layers with vehicle data.",
   "main": "code.js",
