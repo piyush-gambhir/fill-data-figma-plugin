@@ -16,6 +16,10 @@ pnpm watch
 
 Import this repository's `manifest.json` as a development plugin in Figma. `code.ts` compiles to `code.js`; `ui.html` supplies the plugin interface. Figma injects the `figma` runtime global, so the unrelated npm `figma` package is unnecessary and has been removed. The existing manifest identity and network permissions are preserved.
 
+## Vehicle images
+
+Figma only lets a plugin load images from the hosts listed in `manifest.json`. Before inserting images from your sheet, replace `https://example.com` under `networkAccess.allowedDomains` with the host your image links use. The links in `Vehicle Data.csv` are placeholders.
+
 ## Upgrade verification
 
 TypeScript 7.0.2 handles checking and compilation through explicit package paths. TypeScript 6.0.3 remains for the typed ESLint compiler API and supported peer range. A global TypeScript installation is unnecessary.
