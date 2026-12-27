@@ -12,7 +12,10 @@
     "lint": "eslint .",
     "lint:fix": "eslint --fix .",
     "watch": "npm run build -- --watch",
-    "typecheck": "node node_modules/typescript7/bin/tsc --noEmit -p tsconfig.json"
+    "typecheck": "node node_modules/typescript7/bin/tsc --noEmit -p tsconfig.json",
+    "web:dev": "npm --prefix apps/web run dev",
+    "web:build": "node apps/web/build.mjs",
+    "web:check": "node --check apps/web/public/site.js && node apps/web/build.mjs"
   },
   "author": "",
   "license": "",
