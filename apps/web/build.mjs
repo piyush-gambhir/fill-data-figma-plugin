@@ -1,6 +1,6 @@
 import process from "node:process";
 import { cp, readFile, access, rm } from "node:fs/promises";
-import { fileURLToPath } from "node:url";
+import { URL, fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
 process.chdir(fileURLToPath(new URL(".", import.meta.url)));
 const html = await readFile("public/index.html", "utf8");
